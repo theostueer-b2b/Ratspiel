@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Segoe UI", Arial;
+    background: linear-gradient(135deg, #1d2671, #0f2027);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 30px 40px;
+    border-radius: 20px;
+    width: 390px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #5c7cff;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #758bff;
+}
+
+.reset {
+    margin-top: 10px;
+    width: 100%;
+    background: #ff5c5c;
+}
+
+.reset:hover {
+    background: #ff7a7a;
+}
+
+#status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+ul {
+    margin-top: 15px;
+    list-style: none;
+    padding: 0;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+li {
+    background: rgba(255,255,255,0.1);
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 8px;
+}
